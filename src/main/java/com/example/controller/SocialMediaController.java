@@ -58,6 +58,11 @@ public class SocialMediaController {
         return messageService.getAllMessages();
     }
 
+    @GetMapping("/accounts/{account_id}/messages")
+    public ResponseEntity<List<Message>> getAllMessageByUserId(@PathVariable(value = "account_id") int accountId){
+        return messageService.getAllMessageByUserId(accountId);
+    }
+
     @GetMapping("/messages/{message_id}")
     public ResponseEntity<Message> getMessageById(@PathVariable(value = "message_id") int messageId){
         return messageService.getMessageById(messageId);

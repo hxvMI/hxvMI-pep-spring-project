@@ -89,5 +89,9 @@ public class MessageService {
         return ResponseEntity.status(200).body(1);
     }
 
+    public ResponseEntity<List<Message>> getAllMessageByUserId(int accountId) {
+        return ResponseEntity.status(200).body(messageRepository.findMessagesByPostedBy(accountId));
+    }
+
 
 }
