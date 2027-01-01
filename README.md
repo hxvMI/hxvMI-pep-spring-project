@@ -1,3 +1,36 @@
+# Social Media Blog API — Spring Boot
+
+A Java REST API built during the Revature pre-employment training program. It supports account registration and login, message creation, retrieval, updates, deletion, and filtering messages by author.
+
+## Technology and structure
+
+- Java 11, Maven, H2, Spring Boot 2.5.5, Spring MVC, Spring Data JPA
+- Controller: HTTP routes and request/response handling.
+- Service: validation and application logic.
+- Repository: Spring Data JPA persistence and derived queries.
+- Tests: supplied Revature endpoint tests and Spring bean verification.
+
+## API overview
+
+| Method | Route | Purpose |
+| --- | --- | --- |
+| POST | `/register` | Create an account |
+| POST | `/login` | Verify credentials |
+| POST | `/messages` | Create a message |
+| GET | `/messages` | List messages |
+| GET | `/messages/{message_id}` | Retrieve a message |
+| PATCH | `/messages/{message_id}` | Update message text |
+| DELETE | `/messages/{message_id}` | Delete a message |
+| GET | `/accounts/{account_id}/messages` | List an author's messages |
+
+## Running the tests
+
+With Java 11 and Maven installed, run `mvn test` from the repository root. The Spring Boot entry point is `SocialMediaApp` (or run `mvn spring-boot:run`).
+
+This is a training project, not a production authentication system. The original assignment requirements are preserved below.
+
+---
+
 # Project: Spring Social media blog API
 
 ## Background 
